@@ -96,7 +96,7 @@ export default function Navbar() {
                   <Code2 className="w-4 h-4 md:w-5 md:h-5 text-black" />
                 </motion.div>
                 <span className="text-xl md:text-2xl font-bold text-white">
-                  yas<span className="text-emerald-400">.</span>
+                  Imtiaj<span className="text-emerald-400">.</span>
                 </span>
               </div>
             </motion.button>
